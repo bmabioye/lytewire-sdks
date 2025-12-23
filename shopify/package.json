@@ -1,0 +1,79 @@
+{
+  "name": "@lytewire/shopify-gateway",
+  "version": "2.0.0",
+  "description": "LyteWire Payment Gateway for Shopify - Enterprise blockchain payments with sub-3-second settlement",
+  "main": "lytewire-shopify.js",
+  "module": "lytewire-shopify.js",
+  "types": "types/index.d.ts",
+  "files": [
+    "lytewire-shopify.js",
+    "types/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint *.js",
+    "build": "echo 'No build required'",
+    "prepublishOnly": "npm test && npm run lint"
+  },
+  "keywords": [
+    "lytewire",
+    "shopify",
+    "payment-gateway",
+    "blockchain",
+    "opbnb",
+    "crypto-payments",
+    "stablecoin",
+    "fdusd",
+    "usdt",
+    "ae-coin",
+    "enterprise",
+    "multi-tenant"
+  ],
+  "author": "LyteWire <developers@lytewire.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lytewire/shopify-gateway.git"
+  },
+  "homepage": "https://developers.lytewire.com/shopify",
+  "bugs": {
+    "url": "https://github.com/lytewire/shopify-gateway/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "peerDependencies": {
+    "@shopify/shopify-api": ">=7.0.0"
+  },
+  "devDependencies": {
+    "@shopify/shopify-api": "^9.0.0",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0"
+  },
+  "shopify": {
+    "appExtension": true,
+    "paymentGateway": true,
+    "apiVersion": "2024-01",
+    "scopes": [
+      "read_orders",
+      "write_orders",
+      "read_products",
+      "read_customers",
+      "write_payment_customizations"
+    ]
+  },
+  "lytewire": {
+    "sdkVersion": "2.0.0",
+    "minApiVersion": "v2",
+    "features": [
+      "payments",
+      "refunds",
+      "webhooks",
+      "analytics",
+      "enterprise-features",
+      "social-identifiers",
+      "multi-token"
+    ]
+  }
+}
